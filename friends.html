@@ -1,0 +1,172 @@
+bluenova-website/
+│── index.html
+│── about.html
+│── projects.html
+└── style.css
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #eef5ff;
+  color: #222;
+}
+
+nav {
+  background: #004AAD;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffdd55;
+}
+
+.hero {
+  padding: 90px;
+  background: linear-gradient(135deg, #007BFF, #66CCFF);
+  text-align: center;
+  color: white;
+  animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 40px 0;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BlueNova – Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+</nav>
+
+<div class="hero">
+  <h1>Welcome to BlueNova</h1>
+  <p>A clean and stylish personal website.</p>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Introduction</h2>
+    <p>This is your personal space online. Customize it however you like — hobbies, portfolio, or cool info about yourself.</p>
+  </div>
+
+  <div class="card">
+    <h2>Highlights</h2>
+    <p>Show your interests, skills, achievements, or things you're proud of.</p>
+  </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About – BlueNova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+</nav>
+
+<div class="hero">
+  <h1>About Me</h1>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Who Am I?</h2>
+    <p>Write something about yourself — personality, hobbies, goals, or what you enjoy doing.</p>
+  </div>
+
+  <div class="card">
+    <h2>My Interests</h2>
+    <p>Add your favourite games, music, activities, skills, or fun facts.</p>
+  </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Projects – BlueNova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+</nav>
+
+<div class="hero">
+  <h1>My Projects & Interests</h1>
+</div>
+
+<div class="container">
+  <div class="card">
+    <h2>Project 1</h2>
+    <p>Describe something you're building, learning, or exploring.</p>
+  </div>
+
+  <div class="card">
+    <h2>Project 2</h2>
+    <p>This could be school work, coding projects, art, writing, or anything creative.</p>
+  </div>
+
+  <div class="card">
+    <h2>Hobbies</h2>
+    <p>Share your hobbies like gaming, drawing, sports, tech, reading — anything you enjoy.</p>
+  </div>
+</div>
+
+</body>
+</html>
